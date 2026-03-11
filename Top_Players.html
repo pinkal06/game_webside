@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>GameZone</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="style.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark gaming-navbar">
+
+<div class="container-fluid">
+
+<a class="navbar-brand logo" href="#">
+🎮 GameZone
+</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav me-auto">
+
+<li class="nav-item">
+<a class="nav-link active" href="index.html">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="Games.html">Games</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="Top_Players.html">Top Players</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="login.html">login</a>
+</li>
+
+
+
+</ul>
+
+<input class="form-control me-2 search-box" type="search" placeholder="Search Games">
+
+<button class="btn btn-warning search-btn">Search</button>
+
+<button class="btn btn-danger ms-3" data-bs-toggle="modal" data-bs-target="#loginModal">
+Login
+</button>
+
+</div>
+</div>
+</nav>
+
+
+<div class="modal fade" id="loginModal">
+<div class="modal-dialog">
+<div class="modal-content login-box">
+
+<div class="modal-header">
+<h4>Login</h4>
+</div>
+
+<div class="modal-body">
+
+<form>
+
+<input type="text" placeholder="Username" class="form-control mb-3">
+
+<input type="password" placeholder="Password" class="form-control mb-3">
+
+<button class="btn btn-success w-100">
+Login
+</button>
+
+</form>
+
+</div>
+</div>
+</div>
+</div>
+
+<script src="main.js"></script>
+
+<section>
+  
+
+
+<h2 class="section-title">Recent Reviews</h2>
+
+<div class="slider">
+
+<div class="slide-track">
+
+<!-- Card 1 -->
+<div class="card">
+<img src="pexels-kevin-malik-8762811.jpg">
+<div class="rating">9.3</div>
+<div class="game">Assassin's Creed</div>
+<div class="desc">
+Action adventure stealth game with amazing open world.
+</div>
+</div>
+
+<!-- Card 2 -->
+<div class="card">
+<img src="pexels-yankrukov-9072328.jpg">
+<div class="rating">9.5</div>
+<div class="game">Doom</div>
+<div class="desc">
+Fast paced shooting gameplay with powerful weapons.
+</div>
+</div>
+
+<!-- Card 3 -->
+<div class="card">
+<img src="pexels-cottonbro-4004420.jpg">
+<div class="rating">9.1</div>
+<div class="game">Overwatch</div>
+<div class="desc">
+Team based multiplayer shooter with unique heroes.
+</div>
+</div>
+
+<!-- Card 4 -->
+<div class="card">
+<img src="pexels-bi-ravencrow-2154273033-33357504.jpg">
+<div class="rating">9.7</div>
+<div class="game">GTA V</div>
+<div class="desc">
+Open world crime adventure with stunning graphics.
+</div>
+</div>
+
+<!-- Duplicate for smooth infinite scroll -->
+
+<div class="card">
+<img src="pexels-anastasia-shuraeva-9821830.jpg">
+<div class="rating">9.3</div>
+<div class="game">Assassin's Creed</div>
+<div class="desc">
+Action adventure stealth game with amazing open world.
+</div>
+</div>
+
+<div class="card">
+<img src="pexels-kevin-malik-8762316.jpg">
+<div class="rating">9.5</div>
+<div class="game">Doom</div>
+<div class="desc">
+Fast paced shooting gameplay with powerful weapons.
+</div>
+</div>
+
+<div class="card">
+<img src="pexels-yankrukov-9072299.jpg">
+<div class="rating">9.1</div>
+<div class="game">Overwatch</div>
+<div class="desc">
+Team based multiplayer shooter with unique heroes.
+</div>
+</div>
+
+<div class="card">
+<img src="pexels-cottonbro-6557544.jpg">
+<div class="rating">9.7</div>
+<div class="game">GTA V</div>
+<div class="desc">
+Open world crime adventure with stunning graphics.
+</div>
+</div>
+
+</div>
+</div>
+
+</section>
+
+<footer class="game-footer">
+
+<div class="container">
+
+<div class="row">
+
+<!-- Logo -->
+<div class="col-md-4 footer-box">
+<h3 class="logo">🎮 GameZone</h3>
+<p>Play the best online games with amazing graphics and fun gameplay.</p>
+</div>
+
+<!-- Links -->
+<div class="col-md-4 footer-box">
+<h4>Quick Links</h4>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="Games.html">Games</a></li>
+<li><a href="Top_Players.html">Top Players</a></li>
+<li><a href="login.html">Contact</a></li>
+</ul>
+</div>
+
+<!-- Social -->
+<div class="col-md-4 footer-box">
+<h4>Follow Us</h4>
+
+<div class="social-icons">
+<a href="#">🌐</a>
+<a href="#">📘</a>
+<a href="#">📸</a>
+<a href="#">🐦</a>
+</div>
+
+</div>
+
+</div>
+
+<hr>
+
+<p class="copyright">
+© 2026 GameZone | All Rights Reserved
+</p>
+
+</div>
+
+<button id="topBtn">⬆</button>
+
+</footer>
+</body>
+</html>

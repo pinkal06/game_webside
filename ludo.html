@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ludo Game</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+background:#111;
+color:white;
+text-align:center;
+font-family:Verdana;
+}
+
+h1{
+margin-top:20px;
+color:gold;
+text-shadow:0 0 10px gold;
+}
+
+#board{
+width:420px;
+height:420px;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(10,1fr);
+gap:3px;
+margin-top:20px;
+}
+
+.cell{
+background:#333;
+height:40px;
+border-radius:5px;
+}
+
+.player{
+width:25px;
+height:25px;
+border-radius:50%;
+margin:auto;
+margin-top:7px;
+}
+
+.p1{background:red;}
+.p2{background:blue;}
+.p3{background:green;}
+.p4{background:yellow;}
+
+#dice{
+font-size:50px;
+cursor:pointer;
+margin-top:20px;
+}
+
+#dice:hover{
+transform:scale(1.2);
+}
+
+#winner{
+font-size:30px;
+color:gold;
+margin-top:20px;
+}
+
+.trophy{
+font-size:60px;
+animation:pop 1s infinite alternate;
+}
+
+@keyframes pop{
+from{transform:scale(1);}
+to{transform:scale(1.2);}
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>🎮 Ludo Game</h1>
+
+<h4 id="turn">Player 1 Turn</h4>
+
+<div id="board"></div>
+
+<div id="dice" onclick="rollDice()">🎲</div>
+
+<h3>Dice Number : <span id="diceNumber">0</span></h3>
+
+<div id="winner"></div>
+
+<script>
+
+let board=document.getElementById("board")
+
+for(let i=0;i<100;i++){
+
+let cell=document.createElement("div")
+cell.classList.add("cell")
+cell.id="cell"+i
+board.appendChild(cell)
+
+}
+
+let players=[
+{pos:0,class:"p1"},
+{pos:0,class:"p2"},
+{pos:0,class:"p3"},
+{pos:0,class:"p4"}
+]
+
+let turn=0
+
+function drawPlayers(){
+
+document.querySelectorAll(".player").forEach(e=>e.remove())
+
+players.forEach((p)=>{
+
+if(p.pos<100){
+
+let token=document.createElement("div")
+token.classList.add("player",p.class)
+
+document.getElementById("cell"+p.pos).appendChild(token)
+
+}
+
+})
+
+}
+
+drawPlayers()
+
+function rollDice(){
+
+let num=Math.floor(Math.random()*6)+1
+
+document.getElementById("diceNumber").innerText=num
+
+let player=players[turn]
+
+player.pos+=num
+
+if(player.pos>=99){
+
+document.getElementById("winner").innerHTML=
+"<div class='trophy'>🏆</div> Player "+(turn+1)+" Wins!"
+
+return
+
+}
+
+drawPlayers()
+
+turn++
+
+if(turn>3) turn=0
+
+document.getElementById("turn").innerText="Player "+(turn+1)+" Turn"
+
+}
+
+</script>
+
+</body>
+</html>
